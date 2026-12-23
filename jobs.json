@@ -1,7 +1,60 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1220719,
+      "title": "项目实习生-权益研究岗(J19225)",
+      "company": "中金公司",
+      "brand": "中金公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cicc.zhiye.com/social/detail?jobAdId=e5d7d303-1adc-4065-94cc-2ac135ef8cb1",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "证券/基金/期货",
+      "category_l3": "买方分析师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类"
+      ],
+      "graduation_requirement": "国内外院校研究生在读，金融相关专业或复合专业背景",
+      "major_requirement": "国内外院校研究生在读，金融相关专业或复合专业背景",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "行业及公司分析研究能力"
+      ],
+      "posted_at": "2026-12-22T02:04:22",
+      "first_seen_at": "2026-12-22T20:27:00.078613",
+      "last_seen_at": "2026-12-22T20:38:22.534609"
+    },
     {
       "id": 1219426,
       "title": "科研助理",
@@ -52,14 +105,14 @@
       ],
       "posted_at": "2026-12-21T09:18:31",
       "first_seen_at": "2026-12-21T22:29:11.382823",
-      "last_seen_at": "2026-12-21T22:30:43.518776"
+      "last_seen_at": "2026-12-22T22:28:29.835765"
     },
     {
       "id": 1218314,
       "title": "项目实习生-海外多资产交易组(J20038)",
       "company": "中金公司",
       "brand": "中金公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3lvwhP30KZqU3I2wsf1q909j.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -105,14 +158,14 @@
       ],
       "posted_at": "2026-12-21T07:44:14",
       "first_seen_at": "2026-12-21T20:11:13.723019",
-      "last_seen_at": "2026-12-21T20:12:31.779006"
+      "last_seen_at": "2026-12-22T20:27:00.078613"
     },
     {
       "id": 1215796,
       "title": "量化研究实习生-校招项目",
       "company": "凯读投资",
       "brand": "凯读投资",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3plU1g4pjAeZ47mHyy15xx5l.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/ukEXA11n0On4ccwME1Wcz9S.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/social-recruitment/kendallsquarecap/144869#/job/202ed36c-e04e-4654-8594-3e97aebd50bb",
       "status": "open",
@@ -163,7 +216,7 @@
       ],
       "posted_at": "2026-12-18T05:25:35",
       "first_seen_at": "2026-12-18T19:58:20.778566",
-      "last_seen_at": "2026-12-21T20:02:17.408771"
+      "last_seen_at": "2026-12-22T20:00:46.981346"
     },
     {
       "id": 1214605,
@@ -214,7 +267,7 @@
       ],
       "posted_at": "2026-12-17T03:02:13",
       "first_seen_at": "2026-12-17T20:44:40.950367",
-      "last_seen_at": "2026-12-21T21:00:49.969248"
+      "last_seen_at": "2026-12-22T21:10:48.353618"
     },
     {
       "id": 1208999,
@@ -266,7 +319,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:20:55.744353",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1208998,
@@ -317,14 +370,14 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:20:55.744353",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1207796,
       "title": "研究岗实习生(J14114)",
       "company": "国信证券",
       "brand": "国信证券",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2YbncD4CqarH3kWwV31F0ei4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iVMfj4kLUJ2zQFD43AXhfu.png",
       "company_tags": [
         "listed"
       ],
@@ -376,14 +429,14 @@
       ],
       "posted_at": "2026-12-14T02:55:31",
       "first_seen_at": "2026-12-14T21:10:22.014297",
-      "last_seen_at": "2026-12-21T21:20:46.481898"
+      "last_seen_at": "2026-12-22T21:24:48.149150"
     },
     {
       "id": 1205518,
       "title": "分析师助理（建筑建材行业，日常实习）(J14113)",
       "company": "国信证券",
       "brand": "国信证券",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2YbncD4CqarH3kWwV31F0ei4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iVMfj4kLUJ2zQFD43AXhfu.png",
       "company_tags": [
         "listed"
       ],
@@ -440,14 +493,14 @@
       "skills": [],
       "posted_at": "2026-12-11T05:30:34",
       "first_seen_at": "2026-12-11T21:30:57.407416",
-      "last_seen_at": "2026-12-21T21:20:46.481898"
+      "last_seen_at": "2026-12-22T21:24:48.149150"
     },
     {
       "id": 1204815,
       "title": "Intern",
       "company": "Societe Generale",
       "brand": "Societe Generale",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TDYpzH4jrpUpmqz33y06S.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fTj0z17EvYQ1Kdha32lGxSJ.png",
       "company_tags": [
         "foreign",
         "listed"
@@ -490,14 +543,14 @@
       ],
       "posted_at": "2026-12-11T05:00:00",
       "first_seen_at": "2026-12-11T20:31:44.506952",
-      "last_seen_at": "2026-12-21T20:59:17.224218"
+      "last_seen_at": "2026-12-22T20:36:52.354572"
     },
     {
       "id": 1203638,
       "title": "项目实习生-量化研究(J19411)",
       "company": "中金公司",
       "brand": "中金公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -550,14 +603,14 @@
       ],
       "posted_at": "2026-12-10T08:53:55",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-21T20:11:13.723019"
+      "last_seen_at": "2026-12-22T20:27:00.078613"
     },
     {
       "id": 1203634,
       "title": "Project Intern, Corporate Solution (CS) Team(J20010)",
       "company": "中金公司",
       "brand": "中金公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -601,14 +654,14 @@
       ],
       "posted_at": "2026-12-10T07:08:25",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-21T20:11:13.723019"
+      "last_seen_at": "2026-12-22T20:27:00.078613"
     },
     {
       "id": 1205519,
       "title": "研究岗实习生(J14112)",
       "company": "国信证券",
       "brand": "国信证券",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2YbncD4CqarH3kWwV31F0ei4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iVMfj4kLUJ2zQFD43AXhfu.png",
       "company_tags": [
         "listed"
       ],
@@ -656,14 +709,14 @@
       ],
       "posted_at": "2026-12-10T00:33:41",
       "first_seen_at": "2026-12-11T21:30:57.407416",
-      "last_seen_at": "2026-12-21T21:20:46.481898"
+      "last_seen_at": "2026-12-22T21:24:48.149150"
     },
     {
       "id": 1199806,
       "title": "量化投资部-助理研究员岗（实习）",
       "company": "上海国泰海通证券资产管理有限公司",
       "brand": "上海国泰海通证券资产管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jp01s2v13NH4a0QaO2Wwtj9.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/CwGi92PsqFQ1DWltW2KUqLV.png",
       "company_tags": [],
       "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9086885&jobid=174451555",
       "status": "open",
@@ -705,7 +758,7 @@
       "skills": [],
       "posted_at": "2026-12-09T00:00:00",
       "first_seen_at": "2026-12-09T19:56:19.948067",
-      "last_seen_at": "2026-12-21T19:11:45.884632"
+      "last_seen_at": "2026-12-22T19:25:25.457211"
     },
     {
       "id": 1196537,
@@ -763,14 +816,14 @@
       ],
       "posted_at": "2026-12-08T08:35:14",
       "first_seen_at": "2026-12-08T19:09:21.463488",
-      "last_seen_at": "2026-12-21T19:28:21.997805"
+      "last_seen_at": "2026-12-22T19:18:08.120594"
     },
     {
       "id": 1200063,
       "title": "量化策略实习生(暑期)",
       "company": "聚宽投资",
       "brand": "聚宽投资",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1NtZvB3YjquB1oz1gq3RATt9.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/QxZ0g2JDW0qgNEZq2ZfBX2.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/joinquant/92347#/job/8e0dda98-5023-4cb3-9773-4b139a1527ef",
       "status": "open",
@@ -830,14 +883,14 @@
       ],
       "posted_at": "2026-12-08T02:57:22",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-21T19:49:08.136545"
+      "last_seen_at": "2026-12-22T19:47:00.583311"
     },
     {
       "id": 1200064,
       "title": "量化策略实习生(寒假/春季)",
       "company": "聚宽投资",
       "brand": "聚宽投资",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1NtZvB3YjquB1oz1gq3RATt9.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/QxZ0g2JDW0qgNEZq2ZfBX2.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/joinquant/92347#/job/07cc3e1e-0ae2-4d98-8ade-68124212e19f",
       "status": "open",
@@ -898,7 +951,7 @@
       ],
       "posted_at": "2026-12-08T02:54:41",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-21T19:49:08.136545"
+      "last_seen_at": "2026-12-22T19:47:00.583311"
     },
     {
       "id": 1197321,
@@ -951,14 +1004,14 @@
       ],
       "posted_at": "2026-12-08T00:00:00",
       "first_seen_at": "2026-12-08T19:45:08.830430",
-      "last_seen_at": "2026-12-21T19:15:17.427324"
+      "last_seen_at": "2026-12-22T19:31:04.782181"
     },
     {
       "id": 1196453,
       "title": "结构金融部-ABS业务岗（实习）",
       "company": "上海国泰海通证券资产管理有限公司",
       "brand": "上海国泰海通证券资产管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jp01s2v13NH4a0QaO2Wwtj9.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/CwGi92PsqFQ1DWltW2KUqLV.png",
       "company_tags": [],
       "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9086885&jobid=174442172",
       "status": "open",
@@ -1003,14 +1056,14 @@
       "skills": [],
       "posted_at": "2026-12-08T00:00:00",
       "first_seen_at": "2026-12-08T19:06:59.477406",
-      "last_seen_at": "2026-12-21T19:11:45.884632"
+      "last_seen_at": "2026-12-22T19:25:25.457211"
     },
     {
       "id": 1196452,
       "title": "不动产投资部-Reits业务岗（实习）",
       "company": "上海国泰海通证券资产管理有限公司",
       "brand": "上海国泰海通证券资产管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jp01s2v13NH4a0QaO2Wwtj9.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/CwGi92PsqFQ1DWltW2KUqLV.png",
       "company_tags": [],
       "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9086885&jobid=174442167",
       "status": "open",
@@ -1055,14 +1108,14 @@
       "skills": [],
       "posted_at": "2026-12-08T00:00:00",
       "first_seen_at": "2026-12-08T19:06:59.477406",
-      "last_seen_at": "2026-12-21T19:11:45.884632"
+      "last_seen_at": "2026-12-22T19:25:25.457211"
     },
     {
       "id": 1196451,
       "title": "综合策略投资部-助理研究员岗 （衍生品方向）（实习）",
       "company": "上海国泰海通证券资产管理有限公司",
       "brand": "上海国泰海通证券资产管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jp01s2v13NH4a0QaO2Wwtj9.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/CwGi92PsqFQ1DWltW2KUqLV.png",
       "company_tags": [],
       "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9086885&jobid=174442169",
       "status": "open",
@@ -1109,14 +1162,14 @@
       "skills": [],
       "posted_at": "2026-12-08T00:00:00",
       "first_seen_at": "2026-12-08T19:06:59.477406",
-      "last_seen_at": "2026-12-21T19:11:45.884632"
+      "last_seen_at": "2026-12-22T19:25:25.457211"
     },
     {
       "id": 1196450,
       "title": "基金投资部-助理研究员岗（实习）",
       "company": "上海国泰海通证券资产管理有限公司",
       "brand": "上海国泰海通证券资产管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jp01s2v13NH4a0QaO2Wwtj9.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/CwGi92PsqFQ1DWltW2KUqLV.png",
       "company_tags": [],
       "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9086885&jobid=174442174",
       "status": "open",
@@ -1156,7 +1209,7 @@
       "skills": [],
       "posted_at": "2026-12-08T00:00:00",
       "first_seen_at": "2026-12-08T19:06:59.477406",
-      "last_seen_at": "2026-12-21T19:11:45.884632"
+      "last_seen_at": "2026-12-22T19:25:25.457211"
     },
     {
       "id": 1198331,
@@ -1207,14 +1260,14 @@
       "skills": [],
       "posted_at": "2026-12-07T09:57:14",
       "first_seen_at": "2026-12-08T20:43:41.065363",
-      "last_seen_at": "2026-12-21T21:58:37.450337"
+      "last_seen_at": "2026-12-22T21:59:06.298297"
     },
     {
       "id": 1193054,
       "title": "量化建模实习生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -1271,14 +1324,14 @@
       ],
       "posted_at": "2026-12-04T10:46:37",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1193052,
       "title": "投研渠道支持实习生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -1330,14 +1383,14 @@
       ],
       "posted_at": "2026-12-04T10:24:28",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1192443,
       "title": "项目实习生-利率销售组-华北销售组(J20005)",
       "company": "中金公司",
       "brand": "中金公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -1383,68 +1436,14 @@
       ],
       "posted_at": "2026-12-04T06:43:58",
       "first_seen_at": "2026-12-04T20:01:50.882303",
-      "last_seen_at": "2026-12-21T20:11:13.723019"
-    },
-    {
-      "id": 1186693,
-      "title": "项目实习生-首席经济学家办公室(J20004)",
-      "company": "中金公司",
-      "brand": "中金公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://cicc.zhiye.com/social/detail?jobAdId=206f9ed5-551e-489d-9c91-5b6097595c44",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": "卖方分析师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "经济与金融"
-      ],
-      "graduation_requirement": "海内外高校硕士及以上学历在读",
-      "major_requirement": "海内外高校硕士及以上学历在读，金融、经济等专业优先；",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "中英文读写能力"
-      ],
-      "posted_at": "2026-12-03T10:34:20",
-      "first_seen_at": "2026-12-03T17:01:51.590947",
-      "last_seen_at": "2026-12-21T20:11:13.723019"
+      "last_seen_at": "2026-12-22T20:27:00.078613"
     },
     {
       "id": 1187458,
       "title": "日常实习-主权财富研究实习生",
       "company": "嘉实基金管理有限公司",
       "brand": "嘉实基金管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/32dr4U1d0i303aR8DY4ouFZK.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TC7W5nPFeH3ZJ5lr4qvAFX.png",
       "company_tags": [
         "foreign"
       ],
@@ -1480,7 +1479,7 @@
       ],
       "posted_at": "2026-12-03T08:51:00",
       "first_seen_at": "2026-12-03T17:36:26.009325",
-      "last_seen_at": "2026-12-21T20:20:21.164193"
+      "last_seen_at": "2026-12-22T20:26:51.223734"
     },
     {
       "id": 1186496,
@@ -1536,7 +1535,7 @@
       ],
       "posted_at": "2026-12-02T06:29:28",
       "first_seen_at": "2026-12-03T16:49:53.240582",
-      "last_seen_at": "2026-12-21T20:16:25.985738"
+      "last_seen_at": "2026-12-22T20:31:46.348557"
     },
     {
       "id": 1184755,
@@ -1587,14 +1586,14 @@
       "skills": [],
       "posted_at": "2026-12-01T18:07:53",
       "first_seen_at": "2026-12-03T16:13:44.537515",
-      "last_seen_at": "2026-12-21T19:11:28.465625"
+      "last_seen_at": "2026-12-22T19:20:32.327112"
     },
     {
       "id": 1184735,
       "title": "2027 | APEJ | Shanghai | Global Investment Research | Seasonal / Off Cycle Internship",
       "company": "高盛",
       "brand": "高盛",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/FlbFC1XqN8A4zfezl2PkV0w.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2iazXg1cPQOu2m6kpx34M0iF.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -1632,14 +1631,14 @@
       "skills": [],
       "posted_at": "2026-12-01T18:07:53",
       "first_seen_at": "2026-12-03T16:12:53.314725",
-      "last_seen_at": "2026-12-21T19:10:43.254627"
+      "last_seen_at": "2026-12-22T19:19:47.448651"
     },
     {
       "id": 1190456,
       "title": "期货公司经纪业务部实习生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -1687,7 +1686,70 @@
       ],
       "posted_at": "2026-12-01T10:54:36",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
+    },
+    {
+      "id": 1190378,
+      "title": "策略规划实习生",
+      "company": "平安集团",
+      "brand": "中国平安",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=574e8ba498e33faa9dccb32bc3b1d03a",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "证券/基金/期货",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "金融工程",
+        "数学类",
+        "统计学类",
+        "计算机类"
+      ],
+      "graduation_requirement": "2027年毕业的国内外院校硕士及以上学历，金融、经济、统计、数学、金融工程、计算机等相关专业优先；",
+      "major_requirement": "金融、经济、统计、数学、金融工程、计算机等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "市场与产品认知",
+        "逻辑分析",
+        "数据处理",
+        "文字表达能力",
+        "Office（Excel、PPT）"
+      ],
+      "posted_at": "2026-12-01T08:50:51",
+      "first_seen_at": "2026-12-03T18:47:01.815916",
+      "last_seen_at": "2026-12-22T21:24:15.864176"
     },
     {
       "id": 1188546,
@@ -1746,14 +1808,14 @@
       ],
       "posted_at": "2026-12-01T07:57:19",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1190715,
       "title": "TRAINEE: Financing and Advisory",
       "company": "Societe Generale",
       "brand": "Societe Generale",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TDYpzH4jrpUpmqz33y06S.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fTj0z17EvYQ1Kdha32lGxSJ.png",
       "company_tags": [
         "foreign",
         "listed"
@@ -1794,14 +1856,14 @@
       ],
       "posted_at": "2026-12-01T05:00:00",
       "first_seen_at": "2026-12-03T18:57:57.050701",
-      "last_seen_at": "2026-12-21T20:59:17.224218"
+      "last_seen_at": "2026-12-22T20:36:52.354572"
     },
     {
       "id": 1190506,
       "title": "股票量化研究员实习生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -1852,73 +1914,14 @@
       ],
       "posted_at": "2026-12-01T02:35:28",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
-    },
-    {
-      "id": 1181216,
-      "title": "量化金工实习生",
-      "company": "平安集团",
-      "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://campus.pingan.com/positionDetail?positionId=04f7948fa9083076938d82e1c3be0313",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": "量化研究员",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融工程",
-        "数学类",
-        "计算机类"
-      ],
-      "graduation_requirement": "27年毕业的国内外院校硕士及以上学历，计算机/数学/金融工程相关专业优先；",
-      "major_requirement": "计算机/数学/金融工程相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI",
-        "Python",
-        "vibe coding"
-      ],
-      "posted_at": "2026-11-30T16:45:42",
-      "first_seen_at": "2026-11-30T19:12:27.519117",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1183621,
       "title": "衍生品业务实习生(J13992)",
       "company": "国信证券",
       "brand": "国信证券",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2YbncD4CqarH3kWwV31F0ei4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iVMfj4kLUJ2zQFD43AXhfu.png",
       "company_tags": [
         "listed"
       ],
@@ -1966,7 +1969,7 @@
       ],
       "posted_at": "2026-11-30T15:21:11",
       "first_seen_at": "2026-11-30T22:50:25.909165",
-      "last_seen_at": "2026-12-21T21:20:46.481898"
+      "last_seen_at": "2026-12-22T21:24:48.149150"
     },
     {
       "id": 1178864,
@@ -2028,14 +2031,14 @@
       ],
       "posted_at": "2026-11-27T18:02:57",
       "first_seen_at": "2026-11-27T21:42:17.137641",
-      "last_seen_at": "2026-12-21T19:07:56.751525"
+      "last_seen_at": "2026-12-22T19:08:11.852816"
     },
     {
       "id": 1179267,
       "title": "Research Intern",
       "company": "交银国际",
       "brand": "交银国际",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2GGWN41jiipd1bk9YQ4wBk6u.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/20BPTdEjScAjMCNR2RAMtn.png",
       "company_tags": [
         "listed"
       ],
@@ -2085,7 +2088,7 @@
       ],
       "posted_at": "2026-11-27T12:14:07",
       "first_seen_at": "2026-11-27T22:58:37.108282",
-      "last_seen_at": "2026-12-21T21:45:04.581022"
+      "last_seen_at": "2026-12-22T21:38:32.089862"
     },
     {
       "id": 1176323,
@@ -2136,14 +2139,14 @@
       "skills": [],
       "posted_at": "2026-11-26T13:31:22",
       "first_seen_at": "2026-11-26T23:11:42.675887",
-      "last_seen_at": "2026-12-21T20:16:25.985738"
+      "last_seen_at": "2026-12-22T20:31:46.348557"
     },
     {
       "id": 1171003,
       "title": "期货公司研究部实习生",
       "company": "平安期货",
       "brand": "平安期货",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -2197,7 +2200,7 @@
       ],
       "posted_at": "2026-11-25T11:42:04",
       "first_seen_at": "2026-11-25T19:07:58.087119",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1168715,
@@ -2253,7 +2256,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T20:39:18.988582",
-      "last_seen_at": "2026-12-21T19:19:05.644623"
+      "last_seen_at": "2026-12-22T19:19:08.957721"
     },
     {
       "id": 1163960,
@@ -2308,7 +2311,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-23T19:07:42.762995",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     }
   ]
 }
