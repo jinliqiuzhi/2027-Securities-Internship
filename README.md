@@ -1,8 +1,8 @@
 # 2027 证券基金期货实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的证券基金期货方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **39** 个，每天自动更新。
+最近 30 天企业官网新发布的证券基金期货方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **38** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>39</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/securities.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_securities_internship">锦鲤求职 · 证券基金期货实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>38</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/securities.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_securities_internship">锦鲤求职 · 证券基金期货实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/securities.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_securities_internship">
@@ -31,7 +31,7 @@
 ## 目录
 
 - [量化研究员](#量化研究员)（12）
-- [卖方分析师](#卖方分析师)（7）
+- [卖方分析师](#卖方分析师)（6）
 - [买方分析师](#买方分析师)（4）
 - [证券交易员](#证券交易员)（4）
 - [投资银行业务](#投资银行业务)（3）
@@ -64,7 +64,6 @@
 | **高盛高华** | **[2027 ｜ APEJ ｜ Shanghai ｜ Global Investment Research ｜ Seasonal / Off Cycle Internship](https://jinliqiuzhi.com/jobs/1184755.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88)** | 上海 | 2026-12-02 | — |
 | **高盛** | **[2027 ｜ APEJ ｜ Shanghai ｜ Global Investment Research ｜ Seasonal / Off Cycle Internship](https://jinliqiuzhi.com/jobs/1184735.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88)** | — | 2026-12-02 | — |
 | **交银国际** | **[Research Intern](https://jinliqiuzhi.com/jobs/1179267.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88)** | 香港 | 2026-11-27 | — |
-| **平安期货** | **[期货公司研究部实习生](https://jinliqiuzhi.com/jobs/1171003.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88)** | 深圳 | 2026-11-25 | — |
 
 ## 买方分析师
 
