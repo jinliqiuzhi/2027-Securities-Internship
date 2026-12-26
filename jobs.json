@@ -1,7 +1,352 @@
 {
-  "updated": "2026-12-25",
-  "from": "2026-11-26",
+  "updated": "2026-12-26",
+  "from": "2026-11-27",
   "jobs": [
+    {
+      "id": 1226580,
+      "title": "实习生",
+      "company": "中邮证券",
+      "brand": "中邮证券",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3McgIv1eNfmJ2K5EYW2dLe2T.png",
+      "company_tags": [],
+      "url": "https://zhaopin.cnpsec.com/recruitment-internship",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "证券/基金/期货",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "金融学"
+      ],
+      "graduation_requirement": "在校本科生及研究生，金融相关专业优先考虑；",
+      "major_requirement": "在校本科生及研究生，金融相关专业优先考虑；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析处理能力",
+        "OFFICE办公软件",
+        "Excel",
+        "Word",
+        "PPT"
+      ],
+      "posted_at": "2026-12-25T07:51:31",
+      "first_seen_at": "2026-12-25T21:00:49.426705",
+      "last_seen_at": "2026-12-25T21:09:17.152197"
+    },
+    {
+      "id": 1225708,
+      "title": "固定收益业务总部自营信用投资团队实习生",
+      "company": "东方证券",
+      "brand": "东方证券",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Eo5vEENLj82S9Osq2zLNCO.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/dfzq/5546#/job/5ab972bf-9e8e-4275-8c59-d302a08e90f7",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "证券/基金/期货",
+      "category_l3": "买方分析师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "金融学",
+        "统计学类"
+      ],
+      "graduation_requirement": "实习期间需为在校生",
+      "major_requirement": "重点院校硕士及以上学历，金融、财会、经济、统计等相关专业背景",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-25T07:40:03",
+      "first_seen_at": "2026-12-25T19:24:26.264194",
+      "last_seen_at": "2026-12-25T19:25:14.130249"
+    },
+    {
+      "id": 1225709,
+      "title": "固定收益业务总部大宗商品衍生品及碳业务实习生",
+      "company": "东方证券",
+      "brand": "东方证券",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Eo5vEENLj82S9Osq2zLNCO.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/dfzq/5546#/job/1422b534-f752-443a-921a-5a395038a4e2",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "证券/基金/期货",
+      "category_l3": "量化研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学",
+        "金融学类",
+        "金融工程",
+        "数学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "重点院校硕士及以上学历，金融、经济学、数学、工程等相关专业，具备衍生品相关专业知识优先",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel",
+        "PowerPoint"
+      ],
+      "posted_at": "2026-12-25T07:38:54",
+      "first_seen_at": "2026-12-25T19:24:26.264194",
+      "last_seen_at": "2026-12-25T19:25:27.147346"
+    },
+    {
+      "id": 1225711,
+      "title": "东方证券固定收益业务总部国际业务部实习生",
+      "company": "东方证券",
+      "brand": "东方证券",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Eo5vEENLj82S9Osq2zLNCO.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/dfzq/5546#/job/b06a40b3-97cc-4fce-979a-c2a97390e3cc",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "证券/基金/期货",
+      "category_l3": "买方分析师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学",
+        "金融学类",
+        "金融工程",
+        "数学类",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "重点院校硕士及以上学历，金融、经济学、数学、统计学、计算机等相关专业，具备固定收益、外汇或衍生品相关专业知识优先；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-25T07:38:08",
+      "first_seen_at": "2026-12-25T19:24:26.264194",
+      "last_seen_at": "2026-12-25T19:25:39.369805"
+    },
+    {
+      "id": 1225713,
+      "title": "东方证券固定收益业务总部债券销售交易实习生",
+      "company": "东方证券",
+      "brand": "东方证券",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Eo5vEENLj82S9Osq2zLNCO.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/dfzq/5546#/job/b8f11f8d-6e6c-4726-b3bf-39d6615b176c",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "证券/基金/期货",
+      "category_l3": "证券交易员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "重点院校金融相关专业本科生或研究生；对债券市场有简单了解者优先。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel和PowerPoint等办公软件"
+      ],
+      "posted_at": "2026-12-25T07:36:39",
+      "first_seen_at": "2026-12-25T19:24:26.264194",
+      "last_seen_at": "2026-12-25T19:25:26.337517"
+    },
+    {
+      "id": 1225714,
+      "title": "固定收益业务总部-场外衍生品团队-量化策略实习生",
+      "company": "东方证券",
+      "brand": "东方证券",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Eo5vEENLj82S9Osq2zLNCO.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/dfzq/5546#/job/4d08cf2e-6686-45b0-a575-9dac0a8413dd",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "证券/基金/期货",
+      "category_l3": "量化研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融工程",
+        "数学类",
+        "数学与应用数学",
+        "物理学类",
+        "统计学类",
+        "计算机类"
+      ],
+      "graduation_requirement": "全日制硕士及以上在读，数学、物理、统计、金融工程、计算机等理工科背景优先;",
+      "major_requirement": "全日制硕士及以上在读，数学、物理、统计、金融工程、计算机等理工科背景优先;",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python编程",
+        "指数构建",
+        "交易回测",
+        "大类资产配置",
+        "量化交易"
+      ],
+      "posted_at": "2026-12-25T07:35:49",
+      "first_seen_at": "2026-12-25T19:24:26.264194",
+      "last_seen_at": "2026-12-25T19:25:20.070786"
+    },
+    {
+      "id": 1226057,
+      "title": "量化研究实习生（MetaSummer 2027）",
+      "company": "乾象投资",
+      "brand": "乾象投资",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1r3wef3VoMVY1v35okpSUiY.jpg",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/social-recruitment/metabit-trading/26108#/job/389a5bbd-ca30-47d5-a935-133d6d398205",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "证券/基金/期货",
+      "category_l3": "量化研究员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "数学类",
+        "数学与应用数学",
+        "物理学类",
+        "统计学类",
+        "计算机类"
+      ],
+      "graduation_requirement": "量化研究实习生（MetaSummer 2027）\n面向全球高校计算机、数学、物理、统计等 STEM 相关专业，预计2027年9月-2028年8月毕业的本硕博同学。",
+      "major_requirement": "面向全球高校计算机、数学、物理、统计等 STEM 相关专业",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-25T03:53:24",
+      "first_seen_at": "2026-12-25T20:13:38.121104",
+      "last_seen_at": "2026-12-25T20:14:31.729867"
+    },
     {
       "id": 1222814,
       "title": "Project Intern-产品和量化组(J20045)",
@@ -63,7 +408,7 @@
       ],
       "posted_at": "2026-12-23T11:16:24",
       "first_seen_at": "2026-12-23T20:44:35.180098",
-      "last_seen_at": "2026-12-24T20:46:33.905687"
+      "last_seen_at": "2026-12-25T20:05:13.737528"
     },
     {
       "id": 1220719,
@@ -116,7 +461,7 @@
       ],
       "posted_at": "2026-12-22T02:04:22",
       "first_seen_at": "2026-12-22T20:27:00.078613",
-      "last_seen_at": "2026-12-24T20:46:33.905687"
+      "last_seen_at": "2026-12-25T20:05:13.737528"
     },
     {
       "id": 1219426,
@@ -168,7 +513,7 @@
       ],
       "posted_at": "2026-12-21T09:18:31",
       "first_seen_at": "2026-12-21T22:29:11.382823",
-      "last_seen_at": "2026-12-24T22:32:46.253577"
+      "last_seen_at": "2026-12-25T22:32:32.764109"
     },
     {
       "id": 1218314,
@@ -221,7 +566,7 @@
       ],
       "posted_at": "2026-12-21T07:44:14",
       "first_seen_at": "2026-12-21T20:11:13.723019",
-      "last_seen_at": "2026-12-24T20:46:33.905687"
+      "last_seen_at": "2026-12-25T20:05:13.737528"
     },
     {
       "id": 1215796,
@@ -279,7 +624,7 @@
       ],
       "posted_at": "2026-12-18T05:25:35",
       "first_seen_at": "2026-12-18T19:58:20.778566",
-      "last_seen_at": "2026-12-24T20:00:25.237732"
+      "last_seen_at": "2026-12-25T20:00:43.185576"
     },
     {
       "id": 1214605,
@@ -330,7 +675,7 @@
       ],
       "posted_at": "2026-12-17T03:02:13",
       "first_seen_at": "2026-12-17T20:44:40.950367",
-      "last_seen_at": "2026-12-24T21:22:44.899244"
+      "last_seen_at": "2026-12-25T20:56:39.252426"
     },
     {
       "id": 1208999,
@@ -382,7 +727,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:20:55.744353",
-      "last_seen_at": "2026-12-24T19:21:40.460756"
+      "last_seen_at": "2026-12-25T19:21:43.075056"
     },
     {
       "id": 1208998,
@@ -433,7 +778,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:20:55.744353",
-      "last_seen_at": "2026-12-24T19:21:40.460756"
+      "last_seen_at": "2026-12-25T19:21:43.075056"
     },
     {
       "id": 1207796,
@@ -492,7 +837,7 @@
       ],
       "posted_at": "2026-12-14T02:55:31",
       "first_seen_at": "2026-12-14T21:10:22.014297",
-      "last_seen_at": "2026-12-24T21:32:56.194185"
+      "last_seen_at": "2026-12-25T21:14:55.095154"
     },
     {
       "id": 1205518,
@@ -556,7 +901,7 @@
       "skills": [],
       "posted_at": "2026-12-11T05:30:34",
       "first_seen_at": "2026-12-11T21:30:57.407416",
-      "last_seen_at": "2026-12-24T21:32:56.194185"
+      "last_seen_at": "2026-12-25T21:14:55.095154"
     },
     {
       "id": 1204815,
@@ -606,7 +951,7 @@
       ],
       "posted_at": "2026-12-11T05:00:00",
       "first_seen_at": "2026-12-11T20:31:44.506952",
-      "last_seen_at": "2026-12-24T20:34:50.530281"
+      "last_seen_at": "2026-12-25T20:48:43.282974"
     },
     {
       "id": 1203634,
@@ -657,7 +1002,7 @@
       ],
       "posted_at": "2026-12-10T07:08:25",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-24T20:46:33.905687"
+      "last_seen_at": "2026-12-25T20:05:13.737528"
     },
     {
       "id": 1205519,
@@ -712,7 +1057,7 @@
       ],
       "posted_at": "2026-12-10T00:33:41",
       "first_seen_at": "2026-12-11T21:30:57.407416",
-      "last_seen_at": "2026-12-24T21:32:56.194185"
+      "last_seen_at": "2026-12-25T21:14:55.095154"
     },
     {
       "id": 1199806,
@@ -819,7 +1164,7 @@
       ],
       "posted_at": "2026-12-08T08:35:14",
       "first_seen_at": "2026-12-08T19:09:21.463488",
-      "last_seen_at": "2026-12-24T19:26:08.309114"
+      "last_seen_at": "2026-12-25T19:18:04.172963"
     },
     {
       "id": 1200063,
@@ -886,7 +1231,7 @@
       ],
       "posted_at": "2026-12-08T02:57:22",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-24T19:47:37.131952"
+      "last_seen_at": "2026-12-25T19:47:38.758537"
     },
     {
       "id": 1200064,
@@ -954,7 +1299,7 @@
       ],
       "posted_at": "2026-12-08T02:54:41",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-24T19:47:37.131952"
+      "last_seen_at": "2026-12-25T19:47:38.758537"
     },
     {
       "id": 1197321,
@@ -1263,7 +1608,7 @@
       "skills": [],
       "posted_at": "2026-12-07T09:57:14",
       "first_seen_at": "2026-12-08T20:43:41.065363",
-      "last_seen_at": "2026-12-24T22:00:28.117879"
+      "last_seen_at": "2026-12-25T22:00:34.871259"
     },
     {
       "id": 1193054,
@@ -1327,7 +1672,7 @@
       ],
       "posted_at": "2026-12-04T10:46:37",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-24T20:30:43.221052"
+      "last_seen_at": "2026-12-25T21:04:24.298670"
     },
     {
       "id": 1193052,
@@ -1386,18 +1731,18 @@
       ],
       "posted_at": "2026-12-04T10:24:28",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-24T20:30:43.221052"
+      "last_seen_at": "2026-12-25T21:04:24.298670"
     },
     {
-      "id": 1192443,
-      "title": "项目实习生-利率销售组-华北销售组(J20005)",
+      "id": 1186693,
+      "title": "项目实习生-首席经济学家办公室(J20004)",
       "company": "中金公司",
       "brand": "中金公司",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
-      "url": "https://cicc.zhiye.com/social/detail?jobAdId=4e19124f-544b-44c7-8194-3c9e19e1d154",
+      "url": "https://cicc.zhiye.com/social/detail?jobAdId=206f9ed5-551e-489d-9c91-5b6097595c44",
       "status": "open",
       "cities": [
         "北京"
@@ -1412,20 +1757,23 @@
       "recruit_type": "intern",
       "category": "金融",
       "subcategory": "证券/基金/期货",
-      "category_l3": null,
-      "education_min": "bachelor",
+      "category_l3": "卖方分析师",
+      "education_min": "master",
       "years_min": null,
       "years_max": null,
       "industries": [
         "金融"
       ],
-      "majors": [],
-      "graduation_requirement": "本科及以上学历在读",
-      "major_requirement": "本科及以上学历在读，专业不限，对固定收益有浓厚兴趣，有销售与宏观研究实习经历者优先虑；",
-      "major_status": "unrestricted",
-      "overseas_students": null,
+      "majors": [
+        "金融学类",
+        "经济与金融"
+      ],
+      "graduation_requirement": "海内外高校硕士及以上学历在读",
+      "major_requirement": "海内外高校硕士及以上学历在读，金融、经济等专业优先；",
+      "major_status": "unknown",
+      "overseas_students": true,
       "experience_level": "fresh",
-      "experience_requirement": "在读学生",
+      "experience_requirement": null,
       "graduation_years": [],
       "accepts_fresh_grad": true,
       "deadline": null,
@@ -1433,13 +1781,11 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "Office系列办公软件",
-        "书面写作功底",
-        "研究功底"
+        "中英文读写能力"
       ],
-      "posted_at": "2026-12-04T06:43:58",
-      "first_seen_at": "2026-12-04T20:01:50.882303",
-      "last_seen_at": "2026-12-24T20:46:33.905687"
+      "posted_at": "2026-12-03T10:34:20",
+      "first_seen_at": "2026-12-03T17:01:51.590947",
+      "last_seen_at": "2026-12-25T20:05:13.737528"
     },
     {
       "id": 1186496,
@@ -1495,7 +1841,7 @@
       ],
       "posted_at": "2026-12-02T06:29:28",
       "first_seen_at": "2026-12-03T16:49:53.240582",
-      "last_seen_at": "2026-12-24T20:51:50.196072"
+      "last_seen_at": "2026-12-25T20:10:31.056952"
     },
     {
       "id": 1184755,
@@ -1546,7 +1892,7 @@
       "skills": [],
       "posted_at": "2026-12-01T18:07:53",
       "first_seen_at": "2026-12-03T16:13:44.537515",
-      "last_seen_at": "2026-12-24T19:20:04.955674"
+      "last_seen_at": "2026-12-25T19:12:15.221667"
     },
     {
       "id": 1184735,
@@ -1591,7 +1937,7 @@
       "skills": [],
       "posted_at": "2026-12-01T18:07:53",
       "first_seen_at": "2026-12-03T16:12:53.314725",
-      "last_seen_at": "2026-12-24T19:19:15.296513"
+      "last_seen_at": "2026-12-25T19:11:30.913863"
     },
     {
       "id": 1190456,
@@ -1646,7 +1992,7 @@
       ],
       "posted_at": "2026-12-01T10:54:36",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-24T20:30:43.221052"
+      "last_seen_at": "2026-12-25T21:04:24.298670"
     },
     {
       "id": 1190378,
@@ -1709,7 +2055,7 @@
       ],
       "posted_at": "2026-12-01T08:50:51",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-24T20:30:43.221052"
+      "last_seen_at": "2026-12-25T21:04:24.298670"
     },
     {
       "id": 1188546,
@@ -1768,7 +2114,7 @@
       ],
       "posted_at": "2026-12-01T07:57:19",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1190715,
@@ -1816,7 +2162,7 @@
       ],
       "posted_at": "2026-12-01T05:00:00",
       "first_seen_at": "2026-12-03T18:57:57.050701",
-      "last_seen_at": "2026-12-24T20:34:50.530281"
+      "last_seen_at": "2026-12-25T20:48:43.282974"
     },
     {
       "id": 1190506,
@@ -1874,7 +2220,7 @@
       ],
       "posted_at": "2026-12-01T02:35:28",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-24T20:30:43.221052"
+      "last_seen_at": "2026-12-25T21:04:24.298670"
     },
     {
       "id": 1183621,
@@ -1929,7 +2275,7 @@
       ],
       "posted_at": "2026-11-30T15:21:11",
       "first_seen_at": "2026-11-30T22:50:25.909165",
-      "last_seen_at": "2026-12-24T21:32:56.194185"
+      "last_seen_at": "2026-12-25T21:14:55.095154"
     },
     {
       "id": 1178864,
@@ -1991,7 +2337,7 @@
       ],
       "posted_at": "2026-11-27T18:02:57",
       "first_seen_at": "2026-11-27T21:42:17.137641",
-      "last_seen_at": "2026-12-24T19:07:59.426269"
+      "last_seen_at": "2026-12-25T19:08:57.841069"
     },
     {
       "id": 1179267,
@@ -2048,58 +2394,7 @@
       ],
       "posted_at": "2026-11-27T12:14:07",
       "first_seen_at": "2026-11-27T22:58:37.108282",
-      "last_seen_at": "2026-12-24T21:44:31.482649"
-    },
-    {
-      "id": 1176323,
-      "title": "实习生（J10634）(J10634)",
-      "company": "中信建投期货",
-      "brand": "中信建投期货",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/hWr2c2YTIRR4GE500PN4rm.png",
-      "company_tags": [],
-      "url": "https://cfc108.zhiye.com/intern/detail?jobAdId=8f6379c7-03dc-4bbd-bf2e-8f83e774f6ff",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": null,
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "经济学",
-        "金融学",
-        "市场营销"
-      ],
-      "graduation_requirement": "金融学、经济学及市场营销岗在读学生",
-      "major_requirement": "金融学、经济学及市场营销岗在读学生",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 1000,
-      "salary_max": 2000,
-      "skills": [],
-      "posted_at": "2026-11-26T13:31:22",
-      "first_seen_at": "2026-11-26T23:11:42.675887",
-      "last_seen_at": "2026-12-24T20:51:50.196072"
+      "last_seen_at": "2026-12-25T21:38:57.773192"
     }
   ]
 }
