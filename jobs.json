@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30",
-  "from": "2026-12-01",
+  "updated": "2026-12-31",
+  "from": "2026-12-02",
   "jobs": [
     {
       "id": 1230981,
@@ -94,7 +94,7 @@
       ],
       "posted_at": "2026-12-28T00:58:23",
       "first_seen_at": "2026-12-28T20:37:51.236586",
-      "last_seen_at": "2026-12-29T20:16:36.668326"
+      "last_seen_at": "2026-12-30T20:07:46.672649"
     },
     {
       "id": 1226580,
@@ -150,7 +150,7 @@
       ],
       "posted_at": "2026-12-25T07:51:31",
       "first_seen_at": "2026-12-25T21:00:49.426705",
-      "last_seen_at": "2026-12-29T21:14:22.416559"
+      "last_seen_at": "2026-12-30T20:21:18.931477"
     },
     {
       "id": 1225708,
@@ -195,7 +195,7 @@
       "skills": [],
       "posted_at": "2026-12-25T07:40:03",
       "first_seen_at": "2026-12-25T19:24:26.264194",
-      "last_seen_at": "2026-12-29T19:27:48.097991"
+      "last_seen_at": "2026-12-30T19:27:45.084329"
     },
     {
       "id": 1225709,
@@ -244,7 +244,7 @@
       ],
       "posted_at": "2026-12-25T07:38:54",
       "first_seen_at": "2026-12-25T19:24:26.264194",
-      "last_seen_at": "2026-12-29T19:27:48.097991"
+      "last_seen_at": "2026-12-30T19:27:45.084329"
     },
     {
       "id": 1225711,
@@ -294,7 +294,7 @@
       ],
       "posted_at": "2026-12-25T07:38:08",
       "first_seen_at": "2026-12-25T19:24:26.264194",
-      "last_seen_at": "2026-12-29T19:27:48.097991"
+      "last_seen_at": "2026-12-30T19:27:45.084329"
     },
     {
       "id": 1225713,
@@ -339,7 +339,7 @@
       ],
       "posted_at": "2026-12-25T07:36:39",
       "first_seen_at": "2026-12-25T19:24:26.264194",
-      "last_seen_at": "2026-12-29T19:27:48.097991"
+      "last_seen_at": "2026-12-30T19:27:45.084329"
     },
     {
       "id": 1225714,
@@ -393,7 +393,7 @@
       ],
       "posted_at": "2026-12-25T07:35:49",
       "first_seen_at": "2026-12-25T19:24:26.264194",
-      "last_seen_at": "2026-12-29T19:27:48.097991"
+      "last_seen_at": "2026-12-30T19:27:45.084329"
     },
     {
       "id": 1226057,
@@ -441,7 +441,7 @@
       "skills": [],
       "posted_at": "2026-12-25T03:53:24",
       "first_seen_at": "2026-12-25T20:13:38.121104",
-      "last_seen_at": "2026-12-29T20:15:35.002018"
+      "last_seen_at": "2026-12-30T20:14:54.153193"
     },
     {
       "id": 1222814,
@@ -504,60 +504,7 @@
       ],
       "posted_at": "2026-12-23T11:16:24",
       "first_seen_at": "2026-12-23T20:44:35.180098",
-      "last_seen_at": "2026-12-29T20:11:12.473684"
-    },
-    {
-      "id": 1220719,
-      "title": "项目实习生-权益研究岗(J19225)",
-      "company": "中金公司",
-      "brand": "中金公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://cicc.zhiye.com/social/detail?jobAdId=e5d7d303-1adc-4065-94cc-2ac135ef8cb1",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": "买方分析师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类"
-      ],
-      "graduation_requirement": "国内外院校研究生在读，金融相关专业或复合专业背景",
-      "major_requirement": "国内外院校研究生在读，金融相关专业或复合专业背景",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "行业及公司分析研究能力"
-      ],
-      "posted_at": "2026-12-22T02:04:22",
-      "first_seen_at": "2026-12-22T20:27:00.078613",
-      "last_seen_at": "2026-12-29T20:11:12.473684"
+      "last_seen_at": "2026-12-30T20:00:37.580104"
     },
     {
       "id": 1219426,
@@ -609,7 +556,7 @@
       ],
       "posted_at": "2026-12-21T09:18:31",
       "first_seen_at": "2026-12-21T22:29:11.382823",
-      "last_seen_at": "2026-12-29T22:36:38.120427"
+      "last_seen_at": "2026-12-30T22:30:29.840139"
     },
     {
       "id": 1218314,
@@ -662,7 +609,7 @@
       ],
       "posted_at": "2026-12-21T07:44:14",
       "first_seen_at": "2026-12-21T20:11:13.723019",
-      "last_seen_at": "2026-12-29T20:11:12.473684"
+      "last_seen_at": "2026-12-30T20:00:37.580104"
     },
     {
       "id": 1215796,
@@ -720,7 +667,7 @@
       ],
       "posted_at": "2026-12-18T05:25:35",
       "first_seen_at": "2026-12-18T19:58:20.778566",
-      "last_seen_at": "2026-12-29T20:08:38.008493"
+      "last_seen_at": "2026-12-30T20:09:27.722567"
     },
     {
       "id": 1214605,
@@ -771,7 +718,7 @@
       ],
       "posted_at": "2026-12-17T03:02:13",
       "first_seen_at": "2026-12-17T20:44:40.950367",
-      "last_seen_at": "2026-12-29T21:07:00.965788"
+      "last_seen_at": "2026-12-30T20:53:04.377399"
     },
     {
       "id": 1208999,
@@ -823,7 +770,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:20:55.744353",
-      "last_seen_at": "2026-12-29T19:19:48.086202"
+      "last_seen_at": "2026-12-30T19:21:42.267968"
     },
     {
       "id": 1208998,
@@ -874,7 +821,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:20:55.744353",
-      "last_seen_at": "2026-12-29T19:19:48.086202"
+      "last_seen_at": "2026-12-30T19:21:42.267968"
     },
     {
       "id": 1207796,
@@ -933,7 +880,7 @@
       ],
       "posted_at": "2026-12-14T02:55:31",
       "first_seen_at": "2026-12-14T21:10:22.014297",
-      "last_seen_at": "2026-12-29T21:26:21.819701"
+      "last_seen_at": "2026-12-30T21:10:26.913501"
     },
     {
       "id": 1205518,
@@ -997,7 +944,7 @@
       "skills": [],
       "posted_at": "2026-12-11T05:30:34",
       "first_seen_at": "2026-12-11T21:30:57.407416",
-      "last_seen_at": "2026-12-29T21:26:21.819701"
+      "last_seen_at": "2026-12-30T21:10:26.913501"
     },
     {
       "id": 1204815,
@@ -1047,7 +994,7 @@
       ],
       "posted_at": "2026-12-11T05:00:00",
       "first_seen_at": "2026-12-11T20:31:44.506952",
-      "last_seen_at": "2026-12-29T20:46:43.266628"
+      "last_seen_at": "2026-12-30T20:15:16.865142"
     },
     {
       "id": 1203634,
@@ -1098,7 +1045,7 @@
       ],
       "posted_at": "2026-12-10T07:08:25",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-29T20:11:12.473684"
+      "last_seen_at": "2026-12-30T20:00:37.580104"
     },
     {
       "id": 1205519,
@@ -1153,7 +1100,7 @@
       ],
       "posted_at": "2026-12-10T00:33:41",
       "first_seen_at": "2026-12-11T21:30:57.407416",
-      "last_seen_at": "2026-12-29T21:26:21.819701"
+      "last_seen_at": "2026-12-30T21:10:26.913501"
     },
     {
       "id": 1199806,
@@ -1260,7 +1207,7 @@
       ],
       "posted_at": "2026-12-08T08:35:14",
       "first_seen_at": "2026-12-08T19:09:21.463488",
-      "last_seen_at": "2026-12-29T19:11:35.056988"
+      "last_seen_at": "2026-12-30T19:12:11.999447"
     },
     {
       "id": 1200063,
@@ -1327,7 +1274,7 @@
       ],
       "posted_at": "2026-12-08T02:57:22",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-29T19:48:26.765255"
+      "last_seen_at": "2026-12-30T19:51:08.912562"
     },
     {
       "id": 1200064,
@@ -1395,7 +1342,7 @@
       ],
       "posted_at": "2026-12-08T02:54:41",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-29T19:48:26.765255"
+      "last_seen_at": "2026-12-30T19:51:08.912562"
     },
     {
       "id": 1197321,
@@ -1704,7 +1651,7 @@
       "skills": [],
       "posted_at": "2026-12-07T09:57:14",
       "first_seen_at": "2026-12-08T20:43:41.065363",
-      "last_seen_at": "2026-12-29T22:04:47.053170"
+      "last_seen_at": "2026-12-30T21:50:50.724549"
     },
     {
       "id": 1193054,
@@ -1768,7 +1715,7 @@
       ],
       "posted_at": "2026-12-04T10:46:37",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-29T20:36:01.671428"
+      "last_seen_at": "2026-12-30T21:00:44.287565"
     },
     {
       "id": 1193052,
@@ -1827,7 +1774,7 @@
       ],
       "posted_at": "2026-12-04T10:24:28",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-29T20:36:01.671428"
+      "last_seen_at": "2026-12-30T21:00:44.287565"
     },
     {
       "id": 1186693,
@@ -1881,7 +1828,86 @@
       ],
       "posted_at": "2026-12-03T10:34:20",
       "first_seen_at": "2026-12-03T17:01:51.590947",
-      "last_seen_at": "2026-12-29T20:11:12.473684"
+      "last_seen_at": "2026-12-30T20:00:37.580104"
+    },
+    {
+      "id": 1186696,
+      "title": "项目实习生-股权融资业务(J19998)",
+      "company": "中金公司",
+      "brand": "中金公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cicc.zhiye.com/social/detail?jobAdId=91d9bd64-2a0a-4b1c-9346-2fda479178fb",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海",
+        "济南",
+        "青岛",
+        "郑州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "济南"
+        },
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        },
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "郑州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "证券/基金/期货",
+      "category_l3": "投资银行业务",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上学历在读。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "财务分析",
+        "行业分析",
+        "案例研究",
+        "尽职调查",
+        "建模"
+      ],
+      "posted_at": "2026-12-02T06:42:00",
+      "first_seen_at": "2026-12-03T17:01:51.590947",
+      "last_seen_at": "2026-12-30T20:00:37.580104"
     },
     {
       "id": 1186496,
@@ -1937,386 +1963,7 @@
       ],
       "posted_at": "2026-12-02T06:29:28",
       "first_seen_at": "2026-12-03T16:49:53.240582",
-      "last_seen_at": "2026-12-29T20:16:36.668326"
-    },
-    {
-      "id": 1184755,
-      "title": "2027 | APEJ | Shanghai | Global Investment Research | Seasonal / Off Cycle Internship",
-      "company": "高盛高华",
-      "brand": "高盛高华",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1oU5Dj3TZeJA1RCzip2dgXz6.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_2001/job/190268",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": "卖方分析师",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027 | APEJ | Shanghai | Global Investment Research | Seasonal / Off Cycle Internship",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-01T18:07:53",
-      "first_seen_at": "2026-12-03T16:13:44.537515",
-      "last_seen_at": "2026-12-29T19:15:29.026267"
-    },
-    {
-      "id": 1184735,
-      "title": "2027 | APEJ | Shanghai | Global Investment Research | Seasonal / Off Cycle Internship",
-      "company": "高盛",
-      "brand": "高盛",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2iazXg1cPQOu2m6kpx34M0iF.png",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "listed"
-      ],
-      "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_3001/job/190268",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": "卖方分析师",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027 | APEJ | Shanghai | Global Investment Research | Seasonal / Off Cycle Internship",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-01T18:07:53",
-      "first_seen_at": "2026-12-03T16:12:53.314725",
-      "last_seen_at": "2026-12-29T19:14:44.782784"
-    },
-    {
-      "id": 1190456,
-      "title": "期货公司经纪业务部实习生",
-      "company": "平安集团",
-      "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://campus.pingan.com/positionDetail?positionId=f80904805ed336249377639fc75db14c",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类"
-      ],
-      "graduation_requirement": "学历：2027年毕业的国内外重点高校在读硕士；",
-      "major_requirement": "专业：金融、经济类优先；",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "办公软件"
-      ],
-      "posted_at": "2026-12-01T10:54:36",
-      "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-29T20:36:01.671428"
-    },
-    {
-      "id": 1190378,
-      "title": "策略规划实习生",
-      "company": "平安集团",
-      "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://campus.pingan.com/positionDetail?positionId=574e8ba498e33faa9dccb32bc3b1d03a",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "金融工程",
-        "数学类",
-        "统计学类",
-        "计算机类"
-      ],
-      "graduation_requirement": "2027年毕业的国内外院校硕士及以上学历，金融、经济、统计、数学、金融工程、计算机等相关专业优先；",
-      "major_requirement": "金融、经济、统计、数学、金融工程、计算机等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "市场与产品认知",
-        "逻辑分析",
-        "数据处理",
-        "文字表达能力",
-        "Office（Excel、PPT）"
-      ],
-      "posted_at": "2026-12-01T08:50:51",
-      "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-29T20:36:01.671428"
-    },
-    {
-      "id": 1188546,
-      "title": "信用债-经纪人助理实习生",
-      "company": "上海国际货币经纪有限责任公司",
-      "brand": "上海国际货币经纪",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ikNzZ4uaEZb22vpirmZUK5.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229512059161677816",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": "证券交易员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "金融学"
-      ],
-      "graduation_requirement": "本科及以上学历，经济、金融相关专业 ，2027届优先",
-      "major_requirement": "经济、金融相关专业 ，2027届优先",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office软件",
-        "操作电脑",
-        "数据录入设备的操作系统",
-        "数据记录及更新"
-      ],
-      "posted_at": "2026-12-01T07:57:19",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
-    },
-    {
-      "id": 1190715,
-      "title": "TRAINEE: Financing and Advisory",
-      "company": "Societe Generale",
-      "brand": "Societe Generale",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fTj0z17EvYQ1Kdha32lGxSJ.png",
-      "company_tags": [
-        "foreign",
-        "listed"
-      ],
-      "url": "https://careers.societegenerale.com/en/job-offers/trainee-financing-and-advisory-564-en",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "经济学"
-      ],
-      "graduation_requirement": "To be eligible, please ensure you have completed your qualification and will be available to work full time for the duration of Trainee contract.",
-      "major_requirement": "Hold a relevant bachelor’s or master’s degree in finance, Accounting or Controlling or similar",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "MS Excel",
-        "PowerPoint",
-        "Fluent English"
-      ],
-      "posted_at": "2026-12-01T05:00:00",
-      "first_seen_at": "2026-12-03T18:57:57.050701",
-      "last_seen_at": "2026-12-29T20:46:43.266628"
-    },
-    {
-      "id": 1190506,
-      "title": "股票量化研究员实习生",
-      "company": "平安集团",
-      "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://campus.pingan.com/positionDetail?positionId=c5fcd19ca778307498160a4573b148c2",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": "量化研究员",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "数学类",
-        "统计学",
-        "计算机类"
-      ],
-      "graduation_requirement": "27年毕业的国内外院校硕士及以上学历，统计学/计算机/数学相关专业优先；",
-      "major_requirement": "统计学/计算机/数学相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel",
-        "Python"
-      ],
-      "posted_at": "2026-12-01T02:35:28",
-      "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-29T20:36:01.671428"
+      "last_seen_at": "2026-12-30T20:07:46.672649"
     }
   ]
 }
