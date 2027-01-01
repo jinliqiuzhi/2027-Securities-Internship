@@ -1,8 +1,8 @@
 # 2027 证券基金期货实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的证券基金期货方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **36** 个，每天自动更新。
+最近 30 天企业官网新发布的证券基金期货方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **34** 个，每天自动更新。
 
-最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>36</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/securities.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_securities_internship">锦鲤求职 · 证券基金期货实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>34</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/securities.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_securities_internship">锦鲤求职 · 证券基金期货实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/securities.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_securities_internship">
@@ -33,8 +33,8 @@
 - [量化研究员](#量化研究员)（13）
 - [买方分析师](#买方分析师)（4）
 - [证券交易员](#证券交易员)（4）
-- [卖方分析师](#卖方分析师)（4）
-- [投资银行业务](#投资银行业务)（4）
+- [卖方分析师](#卖方分析师)（3）
+- [投资银行业务](#投资银行业务)（3）
 - [其他](#其他)（7）
 
 ## 量化研究员
@@ -80,7 +80,6 @@
 | **万联证券** | **[科研助理](https://jinliqiuzhi.com/jobs/1219426.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88)** | 广州 | 2026-12-21 | — |
 | **国信证券** | **[分析师助理（建筑建材行业，日常实习）(J14113)](https://jinliqiuzhi.com/jobs/1205518.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88)** | 深圳、上海、北京 | 2026-12-11 | — |
 | **中金公司** | **[项目实习生-首席经济学家办公室(J20004)](https://jinliqiuzhi.com/jobs/1186693.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88)** | 北京 | 2026-12-03 | — |
-| **中信建投期货** | **[燃料油&沥青品种应届实习生（校招）J10636(J10636)](https://jinliqiuzhi.com/jobs/1186496.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88)** | 北京 | 2026-12-02 | — |
 
 ## 投资银行业务
 
@@ -89,7 +88,6 @@
 | **中金公司** | **[Project Intern, Corporate Solution (CS) Team(J20010)](https://jinliqiuzhi.com/jobs/1203634.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E6%8A%95%E8%B5%84%E9%93%B6%E8%A1%8C%E4%B8%9A%E5%8A%A1)** | 香港 | 2026-12-10 | — |
 | **上海国泰海通证券资产管理** | **[结构金融部-ABS业务岗（实习）](https://jinliqiuzhi.com/jobs/1196453.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E6%8A%95%E8%B5%84%E9%93%B6%E8%A1%8C%E4%B8%9A%E5%8A%A1)** | 上海 | 2026-12-08 | — |
 | ↳ | **[不动产投资部-Reits业务岗（实习）](https://jinliqiuzhi.com/jobs/1196452.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E6%8A%95%E8%B5%84%E9%93%B6%E8%A1%8C%E4%B8%9A%E5%8A%A1)** | 上海 | 2026-12-08 | — |
-| **中金公司** | **[项目实习生-股权融资业务(J19998)](https://jinliqiuzhi.com/jobs/1186696.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E6%8A%95%E8%B5%84%E9%93%B6%E8%A1%8C%E4%B8%9A%E5%8A%A1)** | 北京、上海、济南 | 2026-12-02 | — |
 
 ## 其他
 
